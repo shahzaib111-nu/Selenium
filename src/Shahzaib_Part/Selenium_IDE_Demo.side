@@ -1,0 +1,1730 @@
+{
+  "id": "4b69db15-785f-4a7f-9c74-7a2eda3d3a35",
+  "version": "2.0",
+  "name": "Test_Project",
+  "url": "https://www.saucedemo.com",
+  "tests": [
+    {
+      "id": "36886b3a-ad02-44b7-ac8f-11c590267852",
+      "name": "TC_01",
+      "commands": [
+        {
+          "id": "e74b5780-14b3-4553-ae74-001e6ee752f7",
+          "comment": "",
+          "command": "open",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6e315afb-8ed8-428c-b3c8-05aed984dabc",
+          "comment": "",
+          "command": "echo",
+          "target": "hello wolrd",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "command": "close",
+          "target": "",
+          "value": "",
+          "id": "29ce71b1-ede6-4007-82cc-3e802f728fe3"
+        }
+      ]
+    },
+    {
+      "id": "f978a769-74e7-424b-9536-0bf079747918",
+      "name": "TC_02",
+      "commands": [
+        {
+          "command": "open",
+          "target": "/",
+          "value": "",
+          "id": "9b1fe447-39df-4883-aee3-54ec41140935"
+        },
+        {
+          "id": "27eb54cc-82a9-4135-9a3b-7cc8000f758a",
+          "comment": "",
+          "command": "echo",
+          "target": "This is Test Case 02",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "command": "close",
+          "target": "",
+          "value": "",
+          "id": "4503a21d-2f19-40d6-877b-f484aea08c59"
+        }
+      ]
+    },
+    {
+      "id": "173685a8-b9d5-4f5e-b394-3aa84ba3f6b7",
+      "name": "Test_Login_page",
+      "commands": [
+        {
+          "id": "c3340227-6892-4dcc-b4f6-ffb01018c1c4",
+          "comment": "",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3d437a0b-ff8c-400a-ba83-6062fbab936d",
+          "comment": "",
+          "command": "setWindowSize",
+          "target": "808x872",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "command": "store",
+          "target": "standard_user",
+          "value": "myUser",
+          "id": "50b994da-e1f6-435f-909e-26d81b27bf2a"
+        },
+        {
+          "id": "618951d6-079d-4a09-b964-3c0b0f20629a",
+          "comment": "",
+          "command": "click",
+          "target": "css=*[data-test=\"username\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"username\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=user-name",
+              "id"
+            ],
+            [
+              "name=user-name",
+              "name"
+            ],
+            [
+              "css=#user-name",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='user-name']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='login_button_container']/div/form/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "a24472c7-c40e-4493-aebd-c5cfbd5aa5e0",
+          "comment": "",
+          "command": "type",
+          "target": "css=#user-name",
+          "targets": [],
+          "value": "${myUser}"
+        },
+        {
+          "id": "523cbc33-370f-42b3-9178-3b5543adea05",
+          "comment": "",
+          "command": "click",
+          "target": "css=*[data-test=\"password\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"password\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='password']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='login_button_container']/div/form/div[2]/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "command": "type",
+          "target": "xpath=//input[@id='password']",
+          "value": "secret_sauce",
+          "id": "ad28ef25-757a-4ac3-b07f-3e78722808e1"
+        },
+        {
+          "id": "f050a9dc-d672-4030-92a2-8ab390df4fca",
+          "comment": "",
+          "command": "click",
+          "target": "css=*[data-test=\"login-button\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"login-button\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=login-button",
+              "id"
+            ],
+            [
+              "name=login-button",
+              "name"
+            ],
+            [
+              "css=#login-button",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='login-button']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='login_button_container']/div/form/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "e2917b8b-ac82-46af-ba75-43f03323bdd8",
+          "comment": "",
+          "command": "click",
+          "target": "css=*[data-test=\"add-to-cart-sauce-labs-backpack\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"add-to-cart-sauce-labs-backpack\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=add-to-cart-sauce-labs-backpack",
+              "id"
+            ],
+            [
+              "name=add-to-cart-sauce-labs-backpack",
+              "name"
+            ],
+            [
+              "css=#add-to-cart-sauce-labs-backpack",
+              "css:finder"
+            ],
+            [
+              "xpath=//button[@id='add-to-cart-sauce-labs-backpack']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='inventory_container']/div/div/div[2]/div[2]/button",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/button",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Add to cart')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "0a2d61ad-1253-4c89-8444-5c28c54f7d3e",
+          "comment": "",
+          "command": "click",
+          "target": "css=*[data-test=\"shopping-cart-badge\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"shopping-cart-badge\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=.shopping_cart_badge",
+              "css:finder"
+            ],
+            [
+              "xpath=//div[@id='shopping_cart_container']/a/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[3]/a/span",
+              "xpath:position"
+            ],
+            [
+              "xpath=//span[contains(.,'1')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "985d880c-672b-4cdf-ad86-c28f20ecd5ff",
+          "comment": "",
+          "command": "click",
+          "target": "css=*[data-test=\"checkout\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"checkout\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=checkout",
+              "id"
+            ],
+            [
+              "name=checkout",
+              "name"
+            ],
+            [
+              "css=#checkout",
+              "css:finder"
+            ],
+            [
+              "xpath=//button[@id='checkout']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='cart_contents_container']/div/div[2]/button[2]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[2]",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Checkout')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "c9c9fd78-6554-422e-8347-8af85bc0f59f",
+          "comment": "",
+          "command": "click",
+          "target": "css=*[data-test=\"firstName\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"firstName\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=first-name",
+              "id"
+            ],
+            [
+              "name=firstName",
+              "name"
+            ],
+            [
+              "css=#first-name",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='first-name']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='checkout_info_container']/div/form/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "17d57d8d-a40a-4de9-b20f-9c7a8eb05bf1",
+          "comment": "",
+          "command": "type",
+          "target": "css=*[data-test=\"firstName\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"firstName\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=first-name",
+              "id"
+            ],
+            [
+              "name=firstName",
+              "name"
+            ],
+            [
+              "css=#first-name",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='first-name']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='checkout_info_container']/div/form/div/div/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//input",
+              "xpath:position"
+            ]
+          ],
+          "value": "Shahzaib"
+        },
+        {
+          "id": "0339eda9-52ab-4638-9ab0-df6db8b230b3",
+          "comment": "",
+          "command": "click",
+          "target": "css=*[data-test=\"lastName\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"lastName\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=last-name",
+              "id"
+            ],
+            [
+              "name=lastName",
+              "name"
+            ],
+            [
+              "css=#last-name",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='last-name']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='checkout_info_container']/div/form/div/div[2]/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "94de7084-6643-4f91-861a-16f9574e6cf8",
+          "comment": "",
+          "command": "type",
+          "target": "css=*[data-test=\"lastName\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"lastName\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=last-name",
+              "id"
+            ],
+            [
+              "name=lastName",
+              "name"
+            ],
+            [
+              "css=#last-name",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='last-name']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='checkout_info_container']/div/form/div/div[2]/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[2]/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "Zia"
+        },
+        {
+          "id": "c376d2aa-cf24-479b-92e4-be17e18adf6e",
+          "comment": "",
+          "command": "click",
+          "target": "css=*[data-test=\"postalCode\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"postalCode\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=postal-code",
+              "id"
+            ],
+            [
+              "name=postalCode",
+              "name"
+            ],
+            [
+              "css=#postal-code",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='postal-code']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='checkout_info_container']/div/form/div/div[3]/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[3]/input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "b09a66cc-87b8-4971-a9f9-0eb59399978d",
+          "comment": "",
+          "command": "type",
+          "target": "css=*[data-test=\"postalCode\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"postalCode\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=postal-code",
+              "id"
+            ],
+            [
+              "name=postalCode",
+              "name"
+            ],
+            [
+              "css=#postal-code",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='postal-code']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='checkout_info_container']/div/form/div/div[3]/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[3]/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "12345"
+        },
+        {
+          "id": "7fe4af4c-ba3c-4fb6-a93e-a23fb9836e4b",
+          "comment": "",
+          "command": "click",
+          "target": "css=*[data-test=\"continue\"]",
+          "targets": [
+            [
+              "css=*[data-test=\"continue\"]",
+              "css:data-attr"
+            ],
+            [
+              "id=continue",
+              "id"
+            ],
+            [
+              "name=continue",
+              "name"
+            ],
+            [
+              "css=#continue",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='continue']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//div[@id='checkout_info_container']/div/form/div[2]/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//form/div[2]/input",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "command": "close",
+          "target": "",
+          "value": "",
+          "id": "a8d7d807-77f0-43e8-963e-3006afa93675"
+        }
+      ]
+    },
+    {
+      "id": "36699a76-ac07-4992-ac14-4f2130b06d7f",
+      "name": "Test_Order_completion",
+      "commands": [
+        {
+          "id": "024f1176-072c-495c-b274-d762e3980424",
+          "command": "open",
+          "target": "https://www.saucedemo.com/",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "css=[data-test=\"username\"]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "6b9b4a80-3d18-4a51-8cf5-2530f69d0031",
+          "targets": [
+            [
+              "css=[data-test=\"username\"]",
+              "css:data-test-id"
+            ],
+            [
+              "id=user-name",
+              "id"
+            ],
+            [
+              "name=user-name",
+              "name"
+            ],
+            [
+              "css=[data-test=\"username\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=#user-name",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='user-name'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='login_button_container']/div/form/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "css=[data-test=\"username\"]",
+          "value": "standard_user",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "8bb2753b-9093-4286-8988-a02b9023c8d9",
+          "targets": [
+            [
+              "css=[data-test=\"username\"]",
+              "css:data-test-id"
+            ],
+            [
+              "id=user-name",
+              "id"
+            ],
+            [
+              "name=user-name",
+              "name"
+            ],
+            [
+              "css=[data-test=\"username\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=#user-name",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='user-name'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='login_button_container']/div/form/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=[data-test=\"password\"]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "ca4324e9-835d-4976-89a8-efdb400068b0",
+          "targets": [
+            [
+              "css=[data-test=\"password\"]",
+              "css:data-test-id"
+            ],
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=[data-test=\"password\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='login_button_container']/div/form/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "css=[data-test=\"password\"]",
+          "value": "secret_sauce",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "c7a18254-5955-4401-a4b9-b2807f0b55c1",
+          "targets": [
+            [
+              "css=[data-test=\"password\"]",
+              "css:data-test-id"
+            ],
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=[data-test=\"password\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='login_button_container']/div/form/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=[data-test=\"login-container\"] > div:nth-of-type(1)",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "7c2a001c-9ee0-4ab0-bde2-c397884badff",
+          "targets": [
+            [
+              "css=[data-test=\"login-container\"] > div:nth-of-type(1)",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='root']/div/div[2]/div)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "css=[data-test=\"username\"]",
+          "value": "problem_user",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "5ed85ae2-1a17-4150-b583-7489611cde35",
+          "targets": [
+            [
+              "css=[data-test=\"username\"]",
+              "css:data-test-id"
+            ],
+            [
+              "id=user-name",
+              "id"
+            ],
+            [
+              "name=user-name",
+              "name"
+            ],
+            [
+              "css=[data-test=\"username\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=#user-name",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='user-name'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='login_button_container']/div/form/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=[data-test=\"login-button\"]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "2fafde8e-ae2f-4d2c-8976-40decec18076",
+          "targets": [
+            [
+              "css=[data-test=\"login-button\"]",
+              "css:data-test-id"
+            ],
+            [
+              "id=login-button",
+              "id"
+            ],
+            [
+              "name=login-button",
+              "name"
+            ],
+            [
+              "css=[data-test=\"login-button\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=#login-button",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-button'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='login_button_container']/div/form/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=[data-test=\"add-to-cart-test.allthethings()-t-shirt-(red)\"]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "875b39e1-38b9-40a0-ba8a-7da907d72b14",
+          "targets": [
+            [
+              "css=[data-test=\"add-to-cart-test.allthethings()-t-shirt-(red)\"]",
+              "css:data-test-id"
+            ],
+            [
+              "id=add-to-cart-test.allthethings()-t-shirt-(red)",
+              "id"
+            ],
+            [
+              "name=add-to-cart-test.allthethings()-t-shirt-(red)",
+              "name"
+            ],
+            [
+              "css=[data-test=\"add-to-cart-test.allthethings()-t-shirt-(red)\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=div:nth-of-type(6) .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='add-to-cart-test.allthethings()-t-shirt-(red)'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='inventory_container']/div/div[6]/div[2]/div[2]/button)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=[data-test=\"add-to-cart-test.allthethings()-t-shirt-(red)\"]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "b9182ae2-4d4e-49ea-986f-c021698de73e",
+          "targets": [
+            [
+              "css=[data-test=\"add-to-cart-test.allthethings()-t-shirt-(red)\"]",
+              "css:data-test-id"
+            ],
+            [
+              "id=add-to-cart-test.allthethings()-t-shirt-(red)",
+              "id"
+            ],
+            [
+              "name=add-to-cart-test.allthethings()-t-shirt-(red)",
+              "name"
+            ],
+            [
+              "css=[data-test=\"add-to-cart-test.allthethings()-t-shirt-(red)\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=div:nth-of-type(6) .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='add-to-cart-test.allthethings()-t-shirt-(red)'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='inventory_container']/div/div[6]/div[2]/div[2]/button)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=react-burger-menu-btn",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "551fa432-9372-4ad6-a6ba-0b6e19940ea9",
+          "targets": [
+            [
+              "id=react-burger-menu-btn",
+              "id"
+            ],
+            [
+              "css=#react-burger-menu-btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='react-burger-menu-btn'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='menu_button_container']/div/div/div/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Open Menu')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=[data-test=\"logout-sidebar-link\"]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "bd9ebc4f-9a1c-4a7f-9600-3514ba75a7bc",
+          "targets": [
+            [
+              "css=[data-test=\"logout-sidebar-link\"]",
+              "css:data-test-id"
+            ],
+            [
+              "id=logout_sidebar_link",
+              "id"
+            ],
+            [
+              "linkText=Logout",
+              "linkText"
+            ],
+            [
+              "css=[data-test=\"logout-sidebar-link\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=[data-test=\"logout-sidebar-link\"]",
+              "css:finder"
+            ],
+            [
+              "xpath=(//a[contains(text(),'Logout')])[1]",
+              "xpath:link"
+            ],
+            [
+              "xpath=(//a[@id='logout_sidebar_link'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='menu_button_container']/div/div[2]/div/nav/a[4])[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=(//a[contains(@href, '#')])[3]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//a[contains(.,'Logout')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "close",
+          "target": "",
+          "value": "",
+          "id": "5867f5f6-3bc7-40f6-8e40-b8e3f87f772d"
+        }
+      ]
+    },
+    {
+      "id": "451aadd1-8424-492d-82ca-e61d4bf05ba8",
+      "name": "DropDown",
+      "commands": [
+        {
+          "id": "45605925-23f0-425f-8e9f-f292251491f3",
+          "command": "open",
+          "target": "https://the-internet.herokuapp.com/",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "linkText=Dropdown",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "52cdcb8b-39dc-41a9-b501-426b91cb8a82",
+          "targets": [
+            [
+              "linkText=Dropdown",
+              "linkText"
+            ],
+            [
+              "css=li:nth-of-type(21) > a",
+              "css:finder"
+            ],
+            [
+              "xpath=(//a[contains(text(),'Dropdown')])[2]",
+              "xpath:link"
+            ],
+            [
+              "xpath=(//div[@id='content']/ul/li[21]/a)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=(//a[contains(@href, '/dropdown')])[1]",
+              "xpath:href"
+            ]
+          ]
+        },
+        {
+          "command": "select",
+          "target": "id=dropdown",
+          "value": "label=Option 2",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "49f15bea-9c0b-4fa9-abcd-1184f04fafb1",
+          "targets": [
+            [
+              "id=dropdown",
+              "id"
+            ],
+            [
+              "css=#dropdown",
+              "css:finder"
+            ],
+            [
+              "xpath=(//select[@id='dropdown'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='content']/div/select)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "mouseDownAt",
+          "target": "id=dropdown",
+          "value": "-0.7922821044921875,-0.1721038818359375",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "08017ff4-8bbf-4a8c-95c1-7cbfe06193f6",
+          "targets": [
+            [
+              "id=dropdown",
+              "id"
+            ],
+            [
+              "css=#dropdown",
+              "css:finder"
+            ],
+            [
+              "xpath=(//select[@id='dropdown'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='content']/div/select)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "mouseMoveAt",
+          "target": "id=dropdown",
+          "value": "-0.7922821044921875,-0.1721038818359375",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "dd65dfa6-3601-4570-9c5b-cbc9d2e7ac47",
+          "targets": [
+            [
+              "id=dropdown",
+              "id"
+            ],
+            [
+              "css=#dropdown",
+              "css:finder"
+            ],
+            [
+              "xpath=(//select[@id='dropdown'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='content']/div/select)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "mouseUpAt",
+          "target": "id=dropdown",
+          "value": "-0.7922821044921875,-0.1721038818359375",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "2acf7e51-4988-41f6-941b-9a3972214a84",
+          "targets": [
+            [
+              "id=dropdown",
+              "id"
+            ],
+            [
+              "css=#dropdown",
+              "css:finder"
+            ],
+            [
+              "xpath=(//select[@id='dropdown'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='content']/div/select)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "close",
+          "target": "",
+          "value": "",
+          "id": "ab07e949-a014-4be9-b8b6-cf7575b3cff2"
+        }
+      ]
+    },
+    {
+      "id": "dd317615-6034-4363-81ce-f9916f8f5860",
+      "name": "WebPageTest",
+      "commands": [
+        {
+          "id": "47625026-7288-4fb8-a69e-50be5e94a50e",
+          "command": "open",
+          "target": "https://www.selenium.dev/selenium/web/web-form.html",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "id=my-text-id",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "30e32398-5ce6-4a6f-b2b0-be8009dea239",
+          "targets": [
+            [
+              "id=my-text-id",
+              "id"
+            ],
+            [
+              "name=my-text",
+              "name"
+            ],
+            [
+              "css=div:nth-of-type(1) > label:nth-of-type(1) > .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='my-text-id'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=my-text-id",
+          "value": "Shahzaib",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "6b8f75d7-d4cb-4632-881c-391d84cdb580",
+          "targets": [
+            [
+              "id=my-text-id",
+              "id"
+            ],
+            [
+              "name=my-text",
+              "name"
+            ],
+            [
+              "css=div:nth-of-type(1) > label:nth-of-type(1) > .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='my-text-id'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=my-password",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "73f56e0c-a941-4a70-903a-1213622386ad",
+          "targets": [
+            [
+              "name=my-password",
+              "name"
+            ],
+            [
+              "css=div:nth-of-type(1) > label:nth-of-type(2) > .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='my-password'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=my-password",
+          "value": "12345678",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "50b02147-aa2e-4e77-a9b4-ff750ec653f0",
+          "targets": [
+            [
+              "name=my-password",
+              "name"
+            ],
+            [
+              "css=div:nth-of-type(1) > label:nth-of-type(2) > .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='my-password'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=my-textarea",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "730ff48b-bee0-4a32-8afb-ce9b8d0d88cb",
+          "targets": [
+            [
+              "name=my-textarea",
+              "name"
+            ],
+            [
+              "css=textarea",
+              "css:finder"
+            ],
+            [
+              "xpath=(//textarea[@name='my-textarea'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=my-textarea",
+          "value": "This is text aread",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "bc00bfb5-3093-4af4-a968-14ba9ef6a9c3",
+          "targets": [
+            [
+              "name=my-textarea",
+              "name"
+            ],
+            [
+              "css=textarea",
+              "css:finder"
+            ],
+            [
+              "xpath=(//textarea[@name='my-textarea'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=my-readonly",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "ab1997d6-2068-4b1d-b1ff-2382ce5914c3",
+          "targets": [
+            [
+              "name=my-readonly",
+              "name"
+            ],
+            [
+              "css=label:nth-of-type(5) > .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='my-readonly'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "select",
+          "target": "name=my-select",
+          "value": "label=Two",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "f287cced-138a-40ab-939e-2490b2ea8f67",
+          "targets": [
+            [
+              "name=my-select",
+              "name"
+            ],
+            [
+              "css=.form-select",
+              "css:finder"
+            ],
+            [
+              "xpath=(//select[@name='my-select'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "mouseDownAt",
+          "target": "name=my-select",
+          "value": "-0.07122802734375,-0.9436187744140625",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "9f48b84d-c332-44cf-91a6-e246a4e98d3b",
+          "targets": [
+            [
+              "name=my-select",
+              "name"
+            ],
+            [
+              "css=.form-select",
+              "css:finder"
+            ],
+            [
+              "xpath=(//select[@name='my-select'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "mouseMoveAt",
+          "target": "name=my-select",
+          "value": "-0.07122802734375,-0.9436187744140625",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "2a2fa52d-47fa-4553-acd4-610c64385ec3",
+          "targets": [
+            [
+              "name=my-select",
+              "name"
+            ],
+            [
+              "css=.form-select",
+              "css:finder"
+            ],
+            [
+              "xpath=(//select[@name='my-select'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "mouseUpAt",
+          "target": "name=my-select",
+          "value": "-0.07122802734375,-0.9436187744140625",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "9d5ea460-6d26-42a5-bc5b-68084855ffc6",
+          "targets": [
+            [
+              "name=my-select",
+              "name"
+            ],
+            [
+              "css=.form-select",
+              "css:finder"
+            ],
+            [
+              "xpath=(//select[@name='my-select'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=my-datalist",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "dfcf7570-c5c5-4244-b3bc-ef0d079771f8",
+          "targets": [
+            [
+              "name=my-datalist",
+              "name"
+            ],
+            [
+              "css=div:nth-of-type(2) > label:nth-of-type(2) > .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='my-datalist'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=my-datalist",
+          "value": "Chicago",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "875e63f9-52b4-471b-8328-648a7e79e3ce",
+          "targets": [
+            [
+              "name=my-datalist",
+              "name"
+            ],
+            [
+              "css=div:nth-of-type(2) > label:nth-of-type(2) > .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='my-datalist'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=my-radio-2",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "81b51d8e-65fa-4eb2-aaeb-b1c945ae3dd4",
+          "targets": [
+            [
+              "id=my-radio-2",
+              "id"
+            ],
+            [
+              "css=div:nth-of-type(3) .form-check-input",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='my-radio-2'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=my-check-2",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "e4b90ce1-9a14-4932-ab51-2d393323b2de",
+          "targets": [
+            [
+              "id=my-check-2",
+              "id"
+            ],
+            [
+              "css=label:nth-of-type(2) > .form-check-input",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='my-check-2'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=my-check-1",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "a8ca97de-57ce-46fc-8f1c-994701990643",
+          "targets": [
+            [
+              "id=my-check-1",
+              "id"
+            ],
+            [
+              "name=my-check",
+              "name"
+            ],
+            [
+              "css=div:nth-of-type(1) > label:nth-of-type(1) > .form-check-input",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='my-check-1'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=my-range",
+          "value": "7",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "f6cbbd36-793d-4963-a332-f4164aaa3e68",
+          "targets": [
+            [
+              "name=my-range",
+              "name"
+            ],
+            [
+              "css=.form-range",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='my-range'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=my-range",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "909c2f26-f483-48c8-b8d6-2ae7f4622033",
+          "targets": [
+            [
+              "name=my-range",
+              "name"
+            ],
+            [
+              "css=.form-range",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='my-range'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=my-date",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "8c83ae6a-7f8b-4785-ad16-63966be05c85",
+          "targets": [
+            [
+              "name=my-date",
+              "name"
+            ],
+            [
+              "css=div:nth-of-type(3) > label:nth-of-type(2) > .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='my-date'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=my-date",
+          "value": "11/18/2026",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "fac36896-b3e3-431d-a904-2de74c2ea15a",
+          "targets": [
+            [
+              "css=[data-date=\"1794960000000\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=tr:nth-of-type(4) > td:nth-of-type(4)",
+              "css:finder"
+            ],
+            [
+              "xpath=//td[contains(.,'18')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=my-colors",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "cfc0c465-c34c-4c2b-b40c-38f7cc440645",
+          "targets": [
+            [
+              "name=my-colors",
+              "name"
+            ],
+            [
+              "css=.form-control-color",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='my-colors'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=my-colors",
+          "value": "#4e4a54",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "68a7c532-bff7-4c49-b3c8-6de78d9c9dba",
+          "targets": [
+            [
+              "name=my-colors",
+              "name"
+            ],
+            [
+              "css=.form-control-color",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='my-colors'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "eb23a946-fe70-4097-98d1-8152405b9384",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 400,
+      "tests": [
+        "36886b3a-ad02-44b7-ac8f-11c590267852",
+        "173685a8-b9d5-4f5e-b394-3aa84ba3f6b7",
+        "36699a76-ac07-4992-ac14-4f2130b06d7f",
+        "dd317615-6034-4363-81ce-f9916f8f5860",
+        "451aadd1-8424-492d-82ca-e61d4bf05ba8"
+      ]
+    }
+  ],
+  "urls": [
+    "https://example.com/",
+    "https://www.saucedemo.com/"
+  ],
+  "plugins": []
+}
