@@ -1,0 +1,143 @@
+2026-11-24 03:23:31,876 - INFO - Starting firefox
+2026-11-24 03:23:41,946 - INFO - Closed firefox
+2026-11-24 03:23:41,985 - INFO - Starting firefox
+2026-11-24 03:23:51,572 - INFO - Closed firefox
+2026-11-24 03:23:51,576 - INFO - Starting firefox
+2026-11-24 03:23:59,546 - INFO - Closed firefox
+2026-11-24 03:23:59,552 - INFO - Starting firefox
+2026-11-24 03:24:05,225 - INFO - Starting valid login test
+2026-11-24 03:24:07,243 - INFO - Login test passed
+2026-11-24 03:24:08,273 - INFO - Closed firefox
+2026-11-24 03:24:08,278 - INFO - Starting firefox
+2026-11-24 03:24:15,194 - INFO - wrong_credentials: Epic sadface: Username and password do not match any user in this service
+2026-11-24 03:24:16,245 - INFO - Closed firefox
+2026-11-24 03:24:16,247 - INFO - Starting firefox
+2026-11-24 03:24:23,225 - INFO - locked_out_user: Epic sadface: Sorry, this user has been locked out.
+2026-11-24 03:24:24,328 - INFO - Closed firefox
+2026-11-24 03:24:24,335 - INFO - Starting firefox
+2026-11-24 03:24:31,791 - INFO - Closed firefox
+2026-11-24 03:24:31,795 - INFO - Starting firefox
+2026-11-24 03:24:38,942 - INFO - Closed firefox
+2026-11-24 03:24:38,945 - INFO - Starting firefox
+2026-11-24 03:24:46,354 - INFO - Closed firefox
+2026-11-24 03:24:46,356 - INFO - Starting firefox
+2026-11-24 03:24:53,442 - INFO - Closed firefox
+2026-11-24 03:24:53,444 - INFO - Starting firefox
+2026-11-24 03:25:02,397 - INFO - Closed firefox
+2026-11-24 03:25:02,400 - INFO - Starting firefox
+2026-11-24 03:25:11,220 - INFO - Closed firefox
+2026-11-24 03:25:11,222 - INFO - Starting firefox
+2026-11-24 03:25:19,553 - INFO - Closed firefox
+2026-11-24 03:25:19,555 - INFO - Starting firefox
+2026-11-24 03:25:26,638 - INFO - Closed firefox
+2026-11-24 03:25:26,643 - INFO - Starting firefox
+2026-11-24 03:25:33,785 - INFO - Closed firefox
+2026-11-24 03:25:33,787 - INFO - Starting firefox
+2026-11-24 03:25:41,120 - INFO - Closed firefox
+2026-11-24 03:25:41,122 - INFO - Starting firefox
+2026-11-24 03:25:48,494 - INFO - Closed firefox
+2026-11-24 03:25:48,497 - INFO - Starting firefox
+2026-11-24 03:25:55,786 - INFO - Closed firefox
+2026-11-24 03:25:55,792 - INFO - Starting firefox
+2026-11-24 03:26:02,776 - INFO - Closed firefox
+2026-11-24 03:26:02,778 - INFO - Starting firefox
+2026-11-24 03:26:11,293 - INFO - Closed firefox
+2026-11-24 03:26:12,277 - INFO - Starting chrome
+2026-11-24 03:26:29,041 - INFO - Closed chrome
+2026-11-24 03:26:29,117 - INFO - Starting chrome
+2026-11-24 03:26:32,004 - INFO - Closed chrome
+2026-11-24 03:26:32,006 - INFO - Starting chrome
+2026-11-24 03:26:34,205 - INFO - Closed chrome
+2026-11-24 03:26:34,208 - INFO - Starting chrome
+2026-11-24 03:26:35,197 - INFO - Starting valid login test
+2026-11-24 03:26:36,967 - INFO - Login test passed
+2026-11-24 03:26:37,073 - INFO - Closed chrome
+2026-11-24 03:26:37,076 - INFO - Starting chrome
+2026-11-24 03:26:39,731 - INFO - wrong_credentials: Epic sadface: Username and password do not match any user in this service
+2026-11-24 03:26:39,830 - INFO - Closed chrome
+2026-11-24 03:26:39,832 - INFO - Starting chrome
+2026-11-24 03:26:42,721 - INFO - locked_out_user: Epic sadface: Sorry, this user has been locked out.
+2026-11-24 03:26:42,826 - INFO - Closed chrome
+2026-11-24 03:26:42,834 - INFO - Starting chrome
+2026-11-24 03:26:45,149 - INFO - Closed chrome
+2026-11-24 03:26:45,152 - INFO - Starting chrome
+2026-11-24 03:26:47,348 - INFO - Closed chrome
+2026-11-24 03:26:47,350 - INFO - Starting chrome
+2026-11-24 03:26:49,430 - INFO - Closed chrome
+2026-11-24 03:26:49,434 - INFO - Starting chrome
+2026-11-24 03:26:51,670 - INFO - Closed chrome
+2026-11-24 03:26:51,675 - INFO - Starting chrome
+2026-11-24 03:26:54,365 - INFO - Closed chrome
+2026-11-24 03:26:54,367 - INFO - Starting chrome
+2026-11-24 03:26:56,740 - INFO - Closed chrome
+2026-11-24 03:26:56,742 - INFO - Starting chrome
+2026-11-24 03:26:59,562 - INFO - Closed chrome
+2026-11-24 03:26:59,565 - INFO - Starting chrome
+2026-11-24 03:27:02,358 - INFO - Closed chrome
+2026-11-24 03:27:02,361 - INFO - Starting chrome
+2026-11-24 03:27:05,053 - INFO - Closed chrome
+2026-11-24 03:27:05,055 - INFO - Starting chrome
+2026-11-24 03:27:07,786 - INFO - Closed chrome
+2026-11-24 03:27:07,790 - INFO - Starting chrome
+2026-11-24 03:27:10,247 - INFO - Closed chrome
+2026-11-24 03:27:10,250 - INFO - Starting chrome
+2026-11-24 03:27:12,572 - INFO - Closed chrome
+2026-11-24 03:27:12,576 - INFO - Starting chrome
+2026-11-24 03:27:14,813 - INFO - Closed chrome
+2026-11-24 03:27:14,815 - INFO - Starting chrome
+2026-11-24 03:27:17,634 - INFO - Closed chrome
+2026-11-24 03:27:23,945 - INFO - Starting firefox
+2026-11-24 03:27:31,682 - INFO - Closed firefox
+2026-11-24 03:27:31,685 - INFO - Starting firefox
+2026-11-24 03:27:39,217 - INFO - Closed firefox
+2026-11-24 03:27:39,219 - INFO - Starting firefox
+2026-11-24 03:27:44,411 - INFO - Starting valid login test
+2026-11-24 03:27:47,780 - INFO - Login test passed
+2026-11-24 03:27:48,945 - INFO - Closed firefox
+2026-11-24 03:27:50,771 - INFO - Starting firefox
+2026-11-24 03:27:50,771 - INFO - Starting firefox
+2026-11-24 03:27:50,771 - INFO - Starting firefox
+2026-11-24 03:28:02,521 - INFO - Closed firefox
+2026-11-24 03:28:02,525 - INFO - Starting firefox
+2026-11-24 03:28:06,997 - INFO - Closed firefox
+2026-11-24 03:28:07,006 - INFO - Starting firefox
+2026-11-24 03:28:07,841 - INFO - Closed firefox
+2026-11-24 03:28:07,845 - INFO - Starting firefox
+2026-11-24 03:28:20,099 - INFO - Closed firefox
+2026-11-24 03:28:20,105 - INFO - Starting firefox
+2026-11-24 03:28:22,147 - INFO - Closed firefox
+2026-11-24 03:28:22,159 - INFO - Starting firefox
+2026-11-24 03:28:24,179 - INFO - Closed firefox
+2026-11-24 03:28:24,185 - INFO - Starting firefox
+2026-11-24 03:28:33,665 - INFO - Closed firefox
+2026-11-24 03:28:33,670 - INFO - Starting firefox
+2026-11-24 03:28:35,415 - INFO - Closed firefox
+2026-11-24 03:28:35,429 - INFO - Starting firefox
+2026-11-24 03:28:37,896 - INFO - Closed firefox
+2026-11-24 03:28:37,905 - INFO - Starting firefox
+2026-11-24 03:28:50,457 - INFO - Closed firefox
+2026-11-24 03:28:50,470 - INFO - Starting firefox
+2026-11-24 03:28:51,878 - INFO - Closed firefox
+2026-11-24 03:28:51,883 - INFO - Starting firefox
+2026-11-24 03:28:53,325 - INFO - Closed firefox
+2026-11-24 03:29:00,567 - INFO - Closed firefox
+2026-11-24 03:29:03,261 - INFO - Closed firefox
+2026-11-24 03:31:45,865 - INFO - Starting chrome
+2026-11-24 03:31:49,372 - INFO - Closed chrome
+2026-11-24 03:31:49,374 - INFO - Starting chrome
+2026-11-24 03:31:51,441 - INFO - Closed chrome
+2026-11-24 03:31:51,443 - INFO - Starting chrome
+2026-11-24 03:31:52,262 - INFO - Starting valid login test
+2026-11-24 03:31:53,861 - INFO - Login test passed
+2026-11-24 03:31:53,960 - INFO - Closed chrome
+2026-11-24 12:16:36,777 - INFO - Starting firefox
+2026-11-24 12:17:03,728 - INFO - Closed firefox
+2026-11-24 12:17:03,798 - INFO - Starting firefox
+2026-11-24 12:17:19,097 - INFO - Closed firefox
+2026-11-24 12:17:19,099 - INFO - Starting firefox
+2026-11-24 12:17:38,492 - INFO - Closed firefox
+2026-11-24 12:17:38,496 - INFO - Starting firefox
+2026-11-24 12:17:46,486 - INFO - Starting valid login test
+2026-11-24 12:17:51,134 - INFO - Login test passed
+2026-11-24 12:17:53,978 - INFO - Closed firefox
+2026-11-24 12:17:53,981 - INFO - Starting firefox

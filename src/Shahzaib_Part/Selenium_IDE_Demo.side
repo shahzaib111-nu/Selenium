@@ -1704,6 +1704,360 @@
           ]
         }
       ]
+    },
+    {
+      "id": "aad75c1f-417f-49c8-8315-133b02e0d26d",
+      "name": "DarazTest",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://www.daraz.pk/",
+          "value": "",
+          "id": "74d2d284-b4a2-4512-b05f-31f73df549d5"
+        },
+        {
+          "command": "type",
+          "target": "id=q",
+          "value": "Jucier Machine",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "66e83db5-7d7a-4f83-8958-3621b3d994fb",
+          "targets": [
+            [
+              "id=q",
+              "id"
+            ],
+            [
+              "name=q",
+              "name"
+            ],
+            [
+              "css=[data-spm-anchor-id=\"a2a0e.tm80335142.search.i0.35e34076FSKidr\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=input:nth-of-type(1)",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='q'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='topActionHeader']/div/div[2]/div/div[2]/div/form/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=q",
+          "value": "${KEY_ENTER}",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "c8798e46-1613-4c1c-9913-593aff966d06",
+          "targets": [
+            [
+              "id=q",
+              "id"
+            ],
+            [
+              "name=q",
+              "name"
+            ],
+            [
+              "css=[data-spm-anchor-id=\"a2a0e.tm80335142.search.i0.35e34076FSKidr\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=input:nth-of-type(1)",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='q'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='topActionHeader']/div/div[2]/div/div[2]/div/form/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=[data-spm=\"list\"] > div:nth-of-type(1) > div > div > div > div:nth-of-type(2)",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "15d613a3-f215-4af1-9282-3b1b64f64342",
+          "targets": [
+            [
+              "css=[data-spm=\"list\"] > div:nth-of-type(1) > div > div > div > div:nth-of-type(2)",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='root']/div/div[2]/div/div/div/div[2]/div/div/div/div[2]/div[2])[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "xpath=(//div[@id='module_quantity-input']/div/div/div/div/a/span/i)[1]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "1db86661-6d90-4778-9fb7-a6e650dad7a8",
+          "targets": [
+            [
+              "css=[data-spm-anchor-id=\"a2a0e.pdp_revamp.0.i0.6fd350b9XgIoGL\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=.next-icon-add",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='module_quantity-input']/div/div/div/div/a/span/i)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "runScript",
+          "target": "window.scrollTo(0,434.89617919921875)",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "b7e3222a-d85e-48ba-8f38-e993aae85a41",
+          "targets": [
+            [
+              "window.scrollTo(0,434.89617919921875)",
+              ""
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "xpath=//span[contains(.,'Add to Cart')]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "f34c6858-5c35-4129-bc54-7fb5793fca1f",
+          "targets": [
+            [
+              "css=[data-spm-anchor-id=\"a2a0e.pdp_revamp.0.i3.6fd350b9XgIoGL\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=button:nth-of-type(2) > .pdp-button-text",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='module_add_to_cart']/div/button[2]/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Add to Cart')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "mouseOver",
+          "target": "xpath=//span[contains(.,'Add to Cart')]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "c4a97172-e538-476e-bb5f-bea62a3e6665",
+          "targets": [
+            [
+              "css=button:nth-of-type(2) > .pdp-button-text",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='module_add_to_cart']/div/button[2]/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Add to Cart')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "xpath=(//input[@value=''])[2]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "3cd95698-e279-4707-8597-4b32ea1fd8a7",
+          "targets": [
+            [
+              "css=[data-spm-anchor-id=\"a2a0e.pdp_revamp.0.i4.6fd350b9XgIoGL\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=div:nth-of-type(1) > .iweb-input-container > .iweb-input",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@value=''])[2]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "close",
+          "target": "",
+          "value": "",
+          "id": "91cba19e-b756-4d17-8efd-7f093deb75f3"
+        }
+      ]
+    },
+    {
+      "id": "0c1e235c-7dc4-426c-bcc1-2c6f8d9fea36",
+      "name": "Fast_Site",
+      "commands": [
+        {
+          "id": "70ab8571-381d-440f-b5d7-07c6dbf10dbb",
+          "command": "open",
+          "target": "https://www.nu.edu.pk/",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "css=div:nth-of-type(3) > .btn-next",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "2984804e-7b70-49ec-bf99-39538bad08a0",
+          "targets": [
+            [
+              "css=div:nth-of-type(3) > .btn-next",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='page-wrapper']/div/div/div[3]/div/div[2]/div[3]/div[2])[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=div:nth-of-type(3) > .btn-next",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "b4203f11-1fa9-4170-9dc3-4af10198f26b",
+          "targets": [
+            [
+              "css=div:nth-of-type(3) > .btn-next",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='page-wrapper']/div/div/div[3]/div/div[2]/div[3]/div[2])[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=div:nth-of-type(3) > .btn-next",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "4de8dbb2-8e95-424d-ab69-87300f27c809",
+          "targets": [
+            [
+              "css=div:nth-of-type(3) > .btn-next",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='page-wrapper']/div/div/div[3]/div/div[2]/div[3]/div[2])[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.active > .top-courses-item span",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "fb3f740e-b937-4d40-a78e-5beeae26621d",
+          "targets": [
+            [
+              "css=.active > .top-courses-item span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='page-wrapper']/div/div/div[3]/div/div[2]/div[2]/div/div/div[6]/div/div/div/div/a[2]/span)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "xpath=(//footer[@id='footer']/div/div/div/div)[1]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "eb7f9c78-f570-4716-a7e2-cdc1adc74fef",
+          "targets": [
+            [
+              "css=.footer-main-wrapper > .row",
+              "css:finder"
+            ],
+            [
+              "xpath=(//footer[@id='footer']/div/div/div/div)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "xpath=(//div[@id='back-top']/a)[1]",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "4d68af68-0fcd-49d3-9ad7-b06eb1b0aca6",
+          "targets": [
+            [
+              "css=.show",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='back-top']/a)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=(//a[contains(@href, '#top')])[1]",
+              "xpath:href"
+            ]
+          ]
+        },
+        {
+          "command": "close",
+          "target": "",
+          "value": "",
+          "id": "06ccf169-8dd5-46b8-870c-ebbc1ee60188"
+        }
+      ]
     }
   ],
   "suites": [
@@ -1726,5 +2080,7 @@
     "https://example.com/",
     "https://www.saucedemo.com/"
   ],
-  "plugins": []
+  "plugins": [],
+  "timeout": 30000,
+  "delay": 2000
 }

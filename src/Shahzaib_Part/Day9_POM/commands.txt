@@ -1,0 +1,114 @@
+=====================================================================
+ Day9_POM - Commands to run the tests
+=====================================================================
+
+FIRST (once per terminal): activate the venv and go to the project
+---------------------------------------------------------------------
+source ~/selenium-python/src/Shahzaib_Part/venv/bin/activate
+cd ~/selenium-python/src/Shahzaib_Part/Day9_POM
+
+
+1. RUN EVERYTHING
+---------------------------------------------------------------------
+pytest                      # all tests, short output
+pytest -v                   # all tests, one line per test
+pytest -v -s                # also show print() and log output in the terminal
+
+
+2. RUN ONE FILE
+---------------------------------------------------------------------
+pytest tests/test_login.py -v               # login page tests
+pytest tests/test_inventory.py -v           # products page test (with retry)
+pytest tests/test_cart.py -v                # add to cart test
+pytest tests/test_web_form.py -v            # all web form tests
+pytest tests/test_registration.py -v        # data-driven test (no browser)
+pytest tests/test_execution_control.py -v   # order / dependency / skip / xfail
+
+
+3. RUN ONE TEST
+---------------------------------------------------------------------
+pytest tests/test_login.py::test_valid_login -v
+pytest tests/test_web_form.py::test_file_upload -v
+pytest "tests/test_login.py::test_invalid_login[locked_out_user]" -v   # one data set only
+
+
+4. RUN TESTS BY NAME (-k matches part of the test name)
+---------------------------------------------------------------------
+pytest -k "login" -v                  # every test with "login" in its name
+pytest -k "dropdown or checkbox" -v
+pytest -k "not web_form" -v           # everything except web form tests
+
+
+5. GROUPS / MARKERS (-m)   (markers are listed in pytest.ini)
+---------------------------------------------------------------------
+pytest --markers                      # list all markers
+pytest -m smoke -v                    # quick critical tests
+pytest -m regression -v
+pytest -m login -v
+pytest -m checkout -v
+pytest -m webform -v
+pytest -m "smoke and login" -v        # tests that have BOTH markers
+pytest -m "smoke or checkout" -v      # tests that have EITHER marker
+pytest -m "not webform" -v            # skip the web form tests
+
+
+6. CROSS BROWSER (--browser option comes from conftest.py)
+---------------------------------------------------------------------
+pytest --browser firefox -v           # default
+pytest --browser chrome -v
+pytest -m smoke --browser chrome -v   # combine with any other option
+
+
+7. HTML REPORT (pytest-html)
+---------------------------------------------------------------------
+pytest --html=reports/report.html --self-contained-html
+pytest -m smoke --browser chrome --html=reports/smoke_chrome.html --self-contained-html
+# then open reports/report.html in a browser
+
+
+8. PARALLEL - run tests at the same time (pytest-xdist)
+---------------------------------------------------------------------
+pytest -n 3 -v                        # 3 browsers at once
+pytest tests/test_web_form.py -n auto # one worker per CPU core
+# Note: dependency tests (test_execution_control.py) may get skipped in
+# parallel because related tests can run in different workers.
+
+
+9. RETRY FAILED TESTS (pytest-rerunfailures)
+---------------------------------------------------------------------
+pytest tests/test_inventory.py -v                 # uses @pytest.mark.flaky in the file
+pytest --reruns 2 --reruns-delay 1 -v             # retry ANY failing test 2 times
+
+
+10. RE-RUN ONLY WHAT FAILED LAST TIME
+---------------------------------------------------------------------
+pytest --lf -v                        # only the tests that failed last run
+pytest --ff -v                        # failed ones first, then the rest
+
+
+11. STOP EARLY / SHOW SLOW TESTS
+---------------------------------------------------------------------
+pytest -x                             # stop at the first failure
+pytest --maxfail=2                    # stop after 2 failures
+pytest --durations=5                  # show the 5 slowest tests
+
+
+12. SEE SKIPPED / XFAIL REASONS
+---------------------------------------------------------------------
+pytest tests/test_execution_control.py -v -rsx
+
+
+13. LIST TESTS WITHOUT RUNNING THEM
+---------------------------------------------------------------------
+pytest --collect-only -q
+
+
+14. LOGS
+---------------------------------------------------------------------
+cat logs/automation.log               # written by utils/logger.py on every run
+tail -f logs/automation.log           # watch it live while tests run
+
+
+15. INSTALL PACKAGES (e.g. on a new computer)
+---------------------------------------------------------------------
+pip install -r requirements.txt

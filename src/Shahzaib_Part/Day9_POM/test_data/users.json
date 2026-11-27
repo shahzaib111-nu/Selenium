@@ -1,0 +1,17 @@
+{
+    "valid_user": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+    },
+
+    "invalid_users": [
+        {"case": "wrong_credentials", "username": "wrong_user", "password": "wrong_password"},
+        {"case": "locked_out_user", "username": "locked_out_user", "password": "secret_sauce"}
+    ],
+
+    "registration": [
+        {"name": "Ali", "email": "ali@gmail.com", "age": 20},
+        {"name": "Ahmed", "email": "ahmed@gmail.com", "age": 22},
+        {"name": "Sara", "email": "sara@gmail.com", "age": 19}
+    ]
+}

@@ -1,8 +1,3 @@
-"""
-Day 4 - Web Form Elements
-Text box, password, text area, radio, checkbox, dropdown, datalist,
-date picker, file upload and submit on the Selenium web form.
-"""
 
 from selenium import webdriver
 from selenium.webdriver.firefox.options import Options
